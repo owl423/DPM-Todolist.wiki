@@ -173,7 +173,7 @@
 ```json
 {
     "title": "수정 된 내용",
-    "done" : "boolean"
+    "done" : false
 }
 ```
 
@@ -221,7 +221,7 @@
       {
         "taskId": 1,
         "title": "상세 정보 내용",
-        "done": "boolean",
+        "done": false,
 	"lastModified": "date"
       }
     ],
@@ -284,7 +284,7 @@
 
 ```json
 {
-    "message" : "등록에 실패했습니다."
+  "message" : "등록에 실패했습니다."
 }
 ```
 
@@ -311,7 +311,7 @@
 ```json
 {
     "title": "수정 된 내용",
-    "done" : "boolean"
+    "done" : false
 }
 ```
 
