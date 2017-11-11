@@ -108,9 +108,9 @@
 {
     "todos": [
       {
-        title: '할 일 내용 제목',
-        done : boolean,
-        lastModified : date
+        "title": "할 일 내용 제목",
+        "done" : "boolean",
+        "lastModified" : "date"
       }
     ],
 }
