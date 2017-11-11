@@ -22,8 +22,8 @@
 
 ```json
 {
-    userId: 1,
-    account: 'my_name'
+    "userId": 1,
+    "account": 'my_name'
 }
 ```
 
@@ -31,7 +31,7 @@
 
 ```json
 {
-    message : "아이디 혹은 암호의 형식이 올바르지 않습니다."
+    "message" : "아이디 혹은 암호의 형식이 올바르지 않습니다."
 }
 ```
 
@@ -39,7 +39,7 @@
 
 ```json
 {
-    message : "이미 사용중인 아이디입니다."
+    "message" : "이미 사용중인 아이디입니다."
 }
 ```
 
