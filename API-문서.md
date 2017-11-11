@@ -254,7 +254,7 @@
 {
     "todos": [
       {
-        "list": "상세 정보 내용",
+        "title": "상세 정보 내용",
 		  "checked": "boolean",
       }
     ],
@@ -271,7 +271,7 @@
 {
     "todos": [
       {
-        "list": "상세 정보 내용",
+        "title": "상세 정보 내용",
 		  "unchecked": "boolean",
       }
     ],
