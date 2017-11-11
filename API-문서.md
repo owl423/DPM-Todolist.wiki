@@ -108,7 +108,8 @@
 {
     "todos": [
       {
-        "title": "할 일 내용 제목",
+        "todoId" : 1,
+        "title" : "할 일 내용 제목",
         "done" : "boolean",
         "lastModified" : "date"
       }
@@ -166,7 +167,6 @@
 
 | 이름 | 설명 | 타입 | 필수 |
 | --- | --- | --- | --- |
-| todoId | 수정할 todo의 id | number | O |
 | title | 수정하고 싶은 내용 목록 제목 (최대 200자) | string | X |
 | done | 완료 여부 | boolean | X |
 
@@ -174,7 +174,6 @@
 
 ```json
 {
-    "todoId" : 1,
     "title": "수정 된 내용",
     "done" : "boolean"
 }
@@ -322,7 +321,6 @@
 
 | 이름 | 설명 | 타입 | 필수 |
 | --- | --- | --- | --- |
-| taskId | 수정할 task의 id | number | O |
 | title | 수정하고 싶은 내용 목록 제목(최대 80자) | string | X |
 | done | 완료 여부 | boolean | X |
 
@@ -330,7 +328,6 @@
 
 ```json
 {
-    "taskId" : 1,
     "title": "수정 된 내용",
     "done" : "boolean"
 }
@@ -370,7 +367,7 @@
 
 ```json
 {
-  "star": "true"
+  "star": true
 }
 ```
 
@@ -388,6 +385,6 @@
 
 ```json
 {
-  "star": "false"
+  "star": false
 }
 ```
