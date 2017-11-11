@@ -23,7 +23,7 @@
 ```json
 {
     "userId": 1,
-    "account": 'my_name'
+    "account": "my_name"
 }
 ```
 
