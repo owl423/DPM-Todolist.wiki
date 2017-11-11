@@ -153,8 +153,6 @@
 ### 수정
 
 - 경로 : PUT /todos/{todo-id}
-
-- 경로 : PUT /todos/{todo-id}
 - 설명 : 할 일을 수정한다
 
 - 헤더
@@ -201,11 +199,7 @@
 
 ```json
 {
-    "todos": [
-      {
-        "taskId": 1
-      }
-    ],
+  "todoId": 1
 }
 ```
 
@@ -223,11 +217,12 @@
 
 ```json
 {
-    "todos": [
+    "todo": [
       {
-        "list": "상세 정보 내용",
-		  "done": "boolean",
-		  "lastModified": "date"
+        "taskId": 1,
+        "title": "상세 정보 내용",
+        "done": "boolean",
+	"lastModified": "date"
       }
     ],
 }
@@ -249,12 +244,7 @@
 
 ```json
 {
-    "todos": [
-      {
-        "title": "상세 정보 내용",
-		  "checked": "boolean",
-      }
-    ],
+  "checked": true
 }
 ```
 
@@ -266,12 +256,7 @@
 
 ```json
 {
-    "todos": [
-      {
-        "title": "상세 정보 내용",
-		  "unchecked": "boolean",
-      }
-    ],
+  "checked": false
 }
 ```
 
@@ -352,11 +337,7 @@
 
 ```json
 {
-    "todos": [
-      {
-        "taskId": 1
-      }
-    ],
+  "taskId": 1
 }
 ```
 
@@ -374,12 +355,7 @@
 
 ```json
 {
-    "todos": [
-      {
-        "title": "상세 정보 내용",
-		  "checked": "boolean",
-      }
-    ],
+  "checked": true
 }
 ```
 
@@ -391,12 +367,7 @@
 
 ```json
 {
-    "todos": [
-      {
-        "title": "상세 정보 내용",
-		  "unchecked": "boolean",
-      }
-    ],
+  "checked": false
 }
 ```
 
