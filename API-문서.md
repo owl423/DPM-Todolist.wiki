@@ -42,14 +42,6 @@
 
 - 경로 : GET /todos/{todo-id}/unchecked
 
-### 중요도
-
-- 경로 : GET /todos/{todo-id}/star
-
-### 중요도 취소
-
-- 경로 : GET /todos/{todo-id}/unstar
-
 ## 세부 항목
 
 ### 생성
