@@ -212,10 +212,36 @@
 ### 완료
 
 - 경로 : GET /todos/{todo-id}/checked
+설명 : 할 일 목록을 완료한다.
+- 응답 - 200 : 할 일 목록 완료
+
+```json
+{
+    "todos": [
+      {
+        "list": "상세 정보 내용",
+		  "checked": "boolean",
+      }
+    ],
+}
+```
 
 ### 완료 취소
 
 - 경로 : GET /todos/{todo-id}/unchecked
+설명 : 할 일 목록 완료를 취소한다.
+- 응답 - 200 : 할 일 목록 완료 취소
+
+```json
+{
+    "todos": [
+      {
+        "list": "상세 정보 내용",
+		  "unchecked": "boolean",
+      }
+    ],
+}
+```
 
 ## 세부 항목
 
