@@ -185,19 +185,21 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
 
 ### 상세 정보 조회
 
-- 경로 : GET /todos/{todo-id}
+- 경로 : GET /todos/{todo-id}/detail
 - 설명 : 할 일 목록을 조회한다
 - 응답 - 200 : 상세 정보 조회 성공
 
 ```json
 {
-    "todoId": 1,
-    "title": "할 일 내용",
-    "done": false,
-    "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
-    "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)",
-    "totalTasks": 10,
-    "doneTasks": 3,
+    "todo" : {
+        "todoId": 1,
+        "title": "할 일 내용",
+        "done": false,
+        "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
+        "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)",
+        "totalTasks": 10,
+        "doneTasks": 3
+    },
     "subtasks": [
         {
             "taskId": 1,
