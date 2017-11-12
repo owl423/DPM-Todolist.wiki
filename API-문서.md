@@ -271,7 +271,7 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
 
 ### 생성
 
-- 경로 : POST /tasks/
+- 경로 : POST /todos/{todo_id}/tasks/
 - 설명 : 세부 항목을 새로 추가한다
 - 요청 (타입 : application/json)
 
