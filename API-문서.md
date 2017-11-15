@@ -87,6 +87,7 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
             "todoId": 1,
             "title": "할 일 내용",
             "done": false,
+            "tag": 1,
             "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
             "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)",
             "totalTasks": 10,
@@ -105,6 +106,7 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
 | 이름 | 설명 | 타입 | 필수 |
 | --- | --- | --- | --- |
 | title | 할 일에 대한 내용 (최소 1자, 최대 200자) | string | O |
+| tag | 추가할 태그 (최소값 0 - 태그 없음, 최대값 12) | integer | X |
 
 - 응답 - 201 : 등록 성공
 
@@ -113,6 +115,7 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
     "todoId": 1,
     "title": "할 일 내용",
     "done": false,
+    "tag: 1,
     "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
     "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)"
 }
@@ -134,6 +137,7 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
 | --- | --- | --- | --- |
 | title | 할 일에 대한 내용 (최소 1자, 최대 200자) | string | O |
 | done | 완료 여부 | boolean | X |
+| tag | 추가할 태그 (최소값 0 - 태그 없음, 최대값 12) | integer | X |
 
 - 응답 - 200 : 수정 성공
 
@@ -142,6 +146,7 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
     "todoId": 1,
     "title": "할 일 내용",
     "done": false,
+    "tag": 1,
     "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
     "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)",
     "totalTasks": 10,
@@ -195,6 +200,7 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
         "todoId": 1,
         "title": "할 일 내용",
         "done": false,
+        "tag": 1,
         "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
         "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)",
         "totalTasks": 10,
@@ -205,6 +211,7 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
             "taskId": 1,
             "title": "세부 항목",
             "done": true,
+            "tag": 0,
             "star": true,
             "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
             "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)"
@@ -267,6 +274,44 @@ API 이름 옆에 (@)가 붙은 항목은 인증 없이도 호출 가능합니�
 
 ```
 -
+```
+
+### 할 일 검색
+
+- 경로 : GET /todos/search?query={query}
+- 설명 : 할 일을 검색한다
+- 요청 (타입 : application/json)
+
+| 이름 | 설명 | 타입 | 필수 |
+| --- | --- | --- | --- |
+| query | 검색할 내용 (최소 1자, 최대 200자) | string | O |
+
+- 응답 - 200 : 검색 정보 제공
+
+```json
+{
+    "todo" : {
+        "todoId": 1,
+        "title": "할 일 내용",
+        "done": false,
+        "tag": 1,
+        "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
+        "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)",
+        "totalTasks": 10,
+        "doneTasks": 3
+    },
+    "subtasks": [
+        {
+            "taskId": 1,
+            "title": "세부 항목",
+            "done": true,
+            "tag": 0,
+            "star": true,
+            "created": "Sun Nov 11 2017 15:00:00 GMT+0900 (KST)",
+            "lastModified": "Sun Nov 12 2017 7:45:00 GMT+0900 (KST)"
+        }, ...
+    ]
+}
 ```
 
 ## 세부 항목
